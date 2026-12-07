@@ -17,3 +17,4 @@
 #cuando vence el tiempo 
 
 #Conclusión
+#La práctica permitió observar como un proceso alterna entre los estados de ejecución y espera sin desperdiciar recursos.
